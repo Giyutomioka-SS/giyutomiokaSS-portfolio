@@ -705,7 +705,7 @@ void main(){
     { n: 'Jetpack Compose', i: 'jetpackcompose', c: '#4285F4', l: 'In production', d: 'Declarative UI for new screens; I migrate XML when it pays off.' },
     { n: 'Android', i: 'android', c: '#3DDC84', l: 'In production', d: 'Native apps for field teams, consumers and SDK users since 2023.' },
     { n: 'Java', i: 'openjdk', c: '#E76F00', l: 'Working knowledge', d: 'Legacy modules, SDK internals and the odd backend tool.' },
-    { n: 'Python', i: 'python', c: '#3776AB', l: 'Working knowledge', d: 'Scripts, automation, GenAI agents and MCP servers.' },
+    { n: 'Python', i: 'python', c: '#3776AB', l: 'Working knowledge', d: 'Scripts, automation, LangGraph agents and RAG.' },
     { n: 'Firebase', i: 'firebase', c: '#FFCA28', l: 'In production', d: 'Auth, Firestore, FCM and Crashlytics in shipped apps.' },
     { n: 'Room & SQLite', i: 'sqlite', c: '#44A8E0', l: 'In production', d: 'Local databases behind offline-first sync.' },
     { n: 'Gradle', i: 'gradle', c: '#4DB6AC', l: 'Working knowledge', d: 'Build logic, product flavours and version catalogs.' },

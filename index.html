@@ -9,7 +9,7 @@
   <!-- Primary SEO -->
   <title>Sumit Singh | Software Engineer · giyutomiokaSS · Tata 1MG</title>
   <meta name="description" content="Sumit Singh (giyutomiokaSS), software engineer at Tata 1MG building Android apps with Kotlin and Jetpack Compose, plus GenAI agents. Core contributor to AnkiDroid. Open to software engineer roles and freelance work." />
-  <meta name="keywords" content="Sumit Singh, giyutomiokaSS, Android Developer, AnkiDroid, Kotlin, Jetpack Compose, open source, Android engineer, Tata 1MG, MVVM, Hilt, Coroutines, GenAI, Agents, Clean Architecture, Kotlin Multiplatform" />
+  <meta name="keywords" content="Sumit Singh, giyutomiokaSS, Android Developer, AnkiDroid, Kotlin, Jetpack Compose, open source, Android engineer, Tata 1MG, MVVM, Hilt, Coroutines, GenAI, Agents, Clean Architecture, TensorFlow Lite, ONNX Runtime, LangGraph, Room, WorkManager" />
   <meta name="author" content="Sumit Singh" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://hiisumit.com/" />
@@ -44,8 +44,8 @@
     "image": "https://hiisumit.com/assets/me.jpg",
     "jobTitle": "Software Engineer",
     "worksFor": { "@type": "Organization", "name": "Tata 1MG" },
-    "description": "Software engineer building Android apps with Kotlin and Jetpack Compose, offline-first sync and GenAI agents.",
-    "knowsAbout": ["Android Development", "Kotlin", "Jetpack Compose", "GenAI Agents", "Open Source Software", "AnkiDroid"],
+    "description": "Software engineer building Android apps with Kotlin and Jetpack Compose, offline-first sync, on-device AI (TensorFlow Lite) and LLM agents.",
+    "knowsAbout": ["Android Development", "Kotlin", "Jetpack Compose", "On-device AI", "TensorFlow Lite", "LLM Agents", "Open Source Software", "AnkiDroid"],
     "sameAs": [
       "https://github.com/giyutomioka-SS",
       "https://linkedin.com/in/sumit-singh07",
@@ -130,7 +130,7 @@
         </svg>
       </span>
     </button>
-    <a class="btn btn--accent btn--sm nav__cta" href="https://drive.google.com/file/d/1zP22Ajhfvt6k3s6LU6d-AkwwSe0VA7wz/view?usp=sharing" target="_blank" rel="noopener">Résumé</a>
+    <a class="btn btn--accent btn--sm nav__cta" href="https://drive.google.com/file/d/1vdGHx_TFaQgvQPL-zF59Wh2a-qfSVoRV/view?usp=sharing" target="_blank" rel="noopener">Résumé</a>
     <button class="nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
       <span></span><span></span>
     </button>
@@ -144,7 +144,7 @@
       <li><a href="#skills" data-scroll><span>Skills</span></a></li>
       <li><a href="#contact" data-scroll><span>Contact</span></a></li>
     </ul>
-    <a class="btn btn--accent menu__cta" href="https://drive.google.com/file/d/1zP22Ajhfvt6k3s6LU6d-AkwwSe0VA7wz/view?usp=sharing" target="_blank" rel="noopener">Résumé</a>
+    <a class="btn btn--accent menu__cta" href="https://drive.google.com/file/d/1vdGHx_TFaQgvQPL-zF59Wh2a-qfSVoRV/view?usp=sharing" target="_blank" rel="noopener">Résumé</a>
   </div>
 
   <main id="top">
@@ -170,7 +170,7 @@
             <ul class="hero__roles" id="roles" aria-label="What I do">
               <li class="is-active"><span class="bar" aria-hidden="true"></span>Software engineer</li>
               <li><span class="bar" aria-hidden="true"></span>Android &amp; Kotlin</li>
-              <li><span class="bar" aria-hidden="true"></span>GenAI agents &amp; MCP</li>
+              <li><span class="bar" aria-hidden="true"></span>On-device AI &amp; LLM agents</li>
               <li><span class="bar" aria-hidden="true"></span>Freelance projects</li>
             </ul>
             <p class="hero__lede" data-hero-fade>Software engineer at Tata 1MG. I build Android apps that thousands of field workers rely on every day.</p>
@@ -240,17 +240,17 @@
             </div>
             <div class="role__body">
               <ul class="role__points" data-rise>
-                <li>Built a fully offline task workflow that syncs when connectivity returns, cutting task failures by 45% and support issues by 40% across 5K+ daily users.</li>
-                <li>Fixed critical crashes and ANRs, lifting the crash-free rate from 87% to 99.3%.</li>
-                <li>Digitised the mid-mile logistics workflow end to end: 10K+ tasks a day tracked in real time, 60% less manual work.</li>
-                <li>Made high-traffic modules 25% faster to load.</li>
-                <li class="is-extra">Added in-app real-time monitoring and alerts, improving compliance by 35% and cutting third-party costs.</li>
-                <li class="is-extra">Showed route and distance between tasks to field users, reducing travel time by 18% and fuel use by 12%.</li>
-                <li class="is-extra">Launched earnings, incentives, leaderboards and scorecards for 3K+ users; upsell participation rose 30%.</li>
-                <li class="is-extra">Enforced automatic app updates, keeping 95%+ of users on the latest version.</li>
+                <li>Built on-device AI checks for sample collection: 4 offline vision models (TensorFlow Lite, ONNX Runtime, PaddleOCR) count vials, read cap colours and tube labels, match name, age, gender and barcode against the order, and block mismatched samples. They run on 18K+ daily orders and cut mismatch errors by ~40%.</li>
+                <li>Built an offline-first field task flow with Room and WorkManager that syncs on reconnect. Task failures fell 45% and support tickets 40% for 5K+ daily active field users.</li>
+                <li>Raised the crash-free rate from 87% to 99.3% by fixing crashes, ANRs and performance issues. Cut APK size by ~25% with R8 and added a force-update flow that keeps 95%+ of users on the latest version.</li>
+                <li>Moved the mid-mile logistics flow into the app: hub pick-up and drop, automatic geofence check-ins, and route and distance between tasks. It tracks 10K+ tasks a day in real time and cut manual work by 60% and travel time by 18%. Fetching distances only for the current and next slot cut Google Distance API calls by ~60%.</li>
+                <li class="is-extra">Integrated Bluetooth coolbox sensors to track sample temperature in the background, alert on breaches and sync readings to the ops dashboard.</li>
+                <li class="is-extra">Closed 15+ VAPT and MobSF findings across 2 production apps: removed hard-coded AWS IoT credentials, restricted the WebView to allowed URLs, added root detection, and locked down exported components and backups.</li>
+                <li class="is-extra">Shipped earnings, incentive, leaderboard and scorecard screens for 3K+ users, raising upsell participation by 30%.</li>
+                <li class="is-extra">Built Claude Code agents that patch vulnerabilities and run first-pass code reviews, cutting review time by 50%.</li>
               </ul>
               <button class="more" type="button" aria-expanded="false" data-more>Show all 8 results</button>
-              <p class="tags">Kotlin · Android · Offline sync · Software architecture</p>
+              <p class="tags">Kotlin · Android · On-device AI · Offline-first · Security</p>
             </div>
           </div>
         </article>
@@ -284,10 +284,11 @@
             </div>
             <div class="role__body">
               <ul class="role__points" data-rise>
-                <li>Integrated the OTPLESS SDK and APIs for silent authentication, smart auth and social sign-in (WhatsApp, Truecaller, Google), raising conversion and security for 50+ companies.</li>
-                <li>Supported the Android, Flutter and React Native SDKs, cutting issue resolution time by 40%.</li>
+                <li>Integrated the OTPLESS SDK and APIs into 50+ client apps across Android, Flutter and React Native: silent network authentication, one-tap WhatsApp, Truecaller and Google sign-in, with an OTP fallback when silent auth fails.</li>
+                <li>Debugged client integrations end to end and fixed critical SDK bugs in deep-link callbacks, activity lifecycle handling and auth-state edge cases, cutting issue resolution time by 40%.</li>
+                <li>Built sample apps and integration guides for each platform, so client developers could go live without hand-holding.</li>
               </ul>
-              <p class="tags">Kotlin · Android · SDKs · Authentication</p>
+              <p class="tags">Kotlin · Android · Flutter · React Native · Authentication</p>
             </div>
           </div>
         </article>
@@ -297,15 +298,16 @@
           <div class="role__grid">
             <div class="role__meta" data-rise>
               <p class="role__metric"><span>92%</span> unauthorised access blocked</p>
-              <p class="role__title">Software Engineering Intern</p>
+              <p class="role__title">Software Development Engineer Intern</p>
               <p class="role__when">June 2024 to September 2024</p>
             </div>
             <div class="role__body">
               <ul class="role__points" data-rise>
-                <li>Blocked rooted devices, preventing 92% of unauthorised access to user data.</li>
-                <li>Refactored the codebase, fixed login and validation bugs, and added an animated splash and digital gold banner; load times fell 15%.</li>
+                <li>Added root, emulator and debugger detection to the lending app, blocking compromised devices from loan and KYC data and stopping 92% of unauthorised access attempts.</li>
+                <li>Fixed login and form-validation bugs in the OTP login and KYC onboarding flows, reducing sign-up drop-offs.</li>
+                <li>Refactored legacy screens to MVVM and shipped UI/UX improvements, making the app load 15% faster.</li>
               </ul>
-              <p class="tags">Android · Security · UI</p>
+              <p class="tags">Android · Security · MVVM · UI</p>
             </div>
           </div>
         </article>
@@ -598,13 +600,14 @@
               <li>Coroutines &amp; Flow</li>
               <li>MVVM &amp; Clean Architecture</li>
               <li>Jetpack Compose</li>
-              <li>XML &amp; ViewBinding</li>
-              <li>Room</li>
+              <li>Multi-module</li>
+              <li>Room &amp; DataStore</li>
               <li>WorkManager</li>
-              <li>Retrofit &amp; OkHttp</li>
-              <li>Hilt &amp; Koin</li>
-              <li>Google Maps SDK</li>
-              <li>Firebase</li>
+              <li>Paging 3</li>
+              <li>Retrofit</li>
+              <li>Hilt &amp; Dagger</li>
+              <li>Google Maps</li>
+              <li>Firebase (Crashlytics, FCM)</li>
             </ul>
             <svg class="tree__wires" aria-hidden="true"></svg>
           </div>
@@ -625,14 +628,16 @@
           <div class="tree tree--right" data-tree>
             <h3 class="tree__title"><span class="tree__node" aria-hidden="true"></span>Tools &amp; AI</h3>
             <ul class="tree__list">
-              <li>GenAI agents</li>
-              <li>MCP servers</li>
-              <li>Python scripting</li>
-              <li>Git &amp; code review</li>
-              <li>Gradle</li>
-              <li>CI/CD</li>
-              <li>JUnit &amp; Espresso</li>
-              <li>Kotlin Multiplatform</li>
+              <li>TensorFlow Lite &amp; ONNX Runtime</li>
+              <li>ML Kit</li>
+              <li>LLM agents &amp; RAG</li>
+              <li>LangGraph</li>
+              <li>Claude Code</li>
+              <li>Prompt engineering</li>
+              <li>JUnit, Mockito &amp; Espresso</li>
+              <li>LeakCanary</li>
+              <li>Gradle &amp; CI/CD</li>
+              <li>Git, Jira &amp; Postman</li>
             </ul>
             <svg class="tree__wires" aria-hidden="true"></svg>
           </div>
@@ -753,6 +758,6 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
-  <script src="app.js?v=15" defer></script>
+  <script src="app.js?v=16" defer></script>
 </body>
 </html>
